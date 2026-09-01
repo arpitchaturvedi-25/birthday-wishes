@@ -92,7 +92,7 @@ You can personalize the birthday experience instantly via URL query parameters o
 
 ### Example Custom URL
 ```
-http://127.0.0.1:5000/?name=Alex&age=24&msg=Wishing+you+an+incredible+year+ahead!
+👉 https://birthdaywish-ten-gold.vercel.app
 ```
 
 ---
