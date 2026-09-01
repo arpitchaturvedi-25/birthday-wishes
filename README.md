@@ -9,7 +9,9 @@
 > **A magical, full-stack interactive birthday celebration web application** designed to deliver unforgettable greetings, interactive cake blowing, dynamic guestbooks, fireworks, and personalized cards.
 
 ---
-
+## 🚀 Live
+ 🔗 https://birthdaywish-ten-gold.vercel.app
+ 
 ## 🌟 Features
 
 - 🎂 **Interactive 3D Birthday Cake** — Blow out individual candles or all at once with interactive particle animations and relight capabilities.
@@ -76,7 +78,9 @@ pip install -r requirements.txt
 ```bash
 python app.py
 ```
-Open your browser and navigate to **`http://127.0.0.1:5000`** 🎉
+Open your browser and navigate to **`
+👉 https://birthdaywish-ten-gold.vercel.app
+** 🎉
 
 ---
 
@@ -107,23 +111,16 @@ You can personalize the birthday experience instantly via URL query parameters o
 | `POST` | `/api/share_link` | Generates a shareable URL | `{"name": "Indra", "age": "25", "msg": "Cheers!"}` |
 
 ---
+💌 For Sophia (Age 21):
+https://birthdaywish-ten-gold.vercel.app/?name=Sophia&age=21&msg=Have+the+most+wonderful+day+ever!
 
-## ☁️ Deployment
+💌 For Indra (Age 25):
+https://birthdaywish-ten-gold.vercel.app/?name=Indra&age=25&msg=Wishing+you+joy+and+boundless+success!
+## ☁️ 🌐 Live URLs:
 
-### Deploy to Render
-1. Push this repository to GitHub/GitLab.
-2. Link your repository in [Render](https://render.com).
-3. The included [render.yaml](file:///c:/Users/chatu/OneDrive/Documents/DATA%20SCIENCE/project-2/birthday%20wishes/render.yaml) will automatically configure the build and start commands:
-   - **Build Command:** `pip install -r requirements.txt`
-   - **Start Command:** `gunicorn app:app`
+  
+👉 https://birthdaywish-ten-gold.vercel.app
 
-### Deploy to Heroku / Railway
-The repository includes a [Procfile](file:///c:/Users/chatu/OneDrive/Documents/DATA%20SCIENCE/project-2/birthday%20wishes/Procfile) ready for one-click deployments:
-```bash
-web: gunicorn app:app
-```
-
----
 
 ## 🛠️ Tech Stack
 
